@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Nature Explore 🌿</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #eef6f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color: #1b6b4a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Gallery Section */
+    section {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #1b6b4a;
+      margin-bottom: 10px;
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0,0,0,0.5);
+      color: white;
+      width: 100%;
+      text-align: center;
+      padding: 5px 0;
+      font-size: 0.9em;
+      border-radius: 0 0 10px 10px;
+    }
+
+    footer {
+      background-color: #1b6b4a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 8px 0;
+      }
+      .gallery-item img {
+        height: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nature Explore 🌿</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="places.html">Places</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Photo Gallery</h2>
+    <p>Explore the stunning beauty of nature through these amazing photos.</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="Mountains.avif" alt="Mountains">
+        <div class="caption">Snowy Mountains</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Beach.avif" alt="Beach">
+        <div class="caption">Golden Beach</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Forest.avif" alt="Forest">
+        <div class="caption">Green Forest</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Lake.avif" alt="Lake">
+        <div class="caption">Peaceful Lake</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Sunset.avif" alt="Sunset">
+        <div class="caption">Evening Sunset</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="Waterfall.avif" alt="Waterfall">
+        <div class="caption">Majestic Waterfall</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nature Explore. Designed by Students 🌿</p>
+  </footer>
+
+</body>
+</html>
